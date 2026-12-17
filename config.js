@@ -47,17 +47,21 @@ const CONFIG = {
       he: 'לתלות כביסה',             en: 'Hang laundry',
       skipHe: 'אין כביסה לתלות',     skipEn: 'Nothing to hang' },
 
-    { id: 'declutter',  weight: 8,  skippable: false,
-      he: 'לסדר את הבית ולהוציא זבל', en: 'Tidy up + take out trash' },
+    { id: 'declutter',  weight: 8,  skippable: true,
+      he: 'לסדר את הבית ולהוציא זבל', en: 'Tidy up + take out trash',
+      skipHe: 'הבית מסודר',          skipEn: 'Already tidy' },
 
-    { id: 'dishes',     weight: 10, skippable: false,
-      he: 'לשטוף כלים',              en: 'Do the dishes' },
+    { id: 'dishes',     weight: 10, skippable: true,
+      he: 'לשטוף כלים',              en: 'Do the dishes',
+      skipHe: 'אין כלים',            skipEn: 'No dishes' },
 
-    { id: 'vacuum',     weight: 10, skippable: false,
-      he: 'לשאוב אבק',               en: 'Vacuum' },
+    { id: 'vacuum',     weight: 10, skippable: true,
+      he: 'לשאוב אבק',               en: 'Vacuum',
+      skipHe: 'הרצפה נקייה',         skipEn: 'Floor is clean' },
 
-    { id: 'sheets_her', weight: 8,  skippable: false,
-      he: 'להחליף מצעים במיטה שלה',   en: 'Change her bedsheets' },
+    { id: 'sheets_her', weight: 8,  skippable: true,
+      he: 'להחליף מצעים במיטה שלה',   en: 'Change her bedsheets',
+      skipHe: 'לא צריך השבוע',       skipEn: 'Not needed this week' },
 
     { id: 'sheets_par', weight: 8,  skippable: true,
       he: 'להחליף מצעים אצל ההורים',  en: "Change parents' bedsheets",
